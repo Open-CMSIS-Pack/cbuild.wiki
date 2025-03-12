@@ -69,7 +69,7 @@ The output is generated in JSON format, providing detailed insights into executi
       },
       {
         "tool": "cbuild",
-        "args": "setup ./get_started.csolution.yml",
+        "args": "setup ./get_started.csolution.yml --context-set=true --packs=true --toolchain=AC6 --update-rte=true",
         "time_ms": 4656
       }
     ]
