@@ -78,7 +78,7 @@ The output is generated in JSON format, providing detailed insights into executi
 ```
 
 ## Customizing the Performance Report Output
-By default, the performance output file is generated in the current working directory. However, users can customize the location and name of the performance report using the hidden `--perf-report` option. 
+By default, the performance output file is generated in the current working directory. However, users can customize the location and name of the performance report using the **hidden **`--perf-report` option. 
 
 Example command:
 ```bash
