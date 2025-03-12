@@ -33,34 +33,44 @@ The output is generated in JSON format, providing detailed insights into executi
 ```json
 [
   {
-    "Example": "vscode-get-started",
-    "OS": "windows",
-    "Arch": "amd64",
+    "example": "vscode-get-started",
+    "os": "windows",
+    "arch": "amd64",
     "performance": [
       {
         "tool": "csolution.exe",
         "args": "list packs --solution=./get_started.csolution.yml --context-set --toolchain=AC6 -m -q -n",
-        "time_ms": 96
+        "time_ms": 280
+      },
+      {
+        "tool": "csolution.exe",
+        "args": "convert --solution=./get_started.csolution.yml --context-set --toolchain=AC6 --quiet",
+        "time_ms": 679
       },
       {
         "tool": "cbuild2cmake.exe",
-        "args": "C:/Temp/vscode-get-started/get_started.cbuild-idx.yml --context-set",
-        "time_ms": 175
+        "args": "C:/Temp/sourabh/vscode-get-started/get_started.cbuild-idx.yml --context-set",
+        "time_ms": 339
       },
       {
         "tool": "cmake.exe",
-        "args": "-G Ninja -S C:\\Temp\\vscode-get-started\\tmp -B C:\\Temp\\sourabh\\vscode-get-started\\tmp -Wno-dev",
-        "time_ms": 428
+        "args": "-G Ninja -S C:\\Temp\\sourabh\\vscode-get-started\\tmp -B C:\\Temp\\sourabh\\vscode-get-started\\tmp -Wno-dev",
+        "time_ms": 1549
       },
       {
         "tool": "ninja",
         "args": "--version",
-        "time_ms": 110
+        "time_ms": 348
       },
       {
         "tool": "cmake.exe",
-        "args": "--build C:\\Temp\\vscode-get-started\\tmp -j 8 --target hello.debug+avh-database -- --quiet",
-        "time_ms": 8232
+        "args": "--build C:\\Temp\\sourabh\\vscode-get-started\\tmp -j 8 --target hello.debug+avh-database -- --quiet",
+        "time_ms": 1359
+      },
+      {
+        "tool": "cbuild",
+        "args": "setup ./get_started.csolution.yml",
+        "time_ms": 4656
       }
     ]
   }
