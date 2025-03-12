@@ -49,12 +49,12 @@ The output is generated in JSON format, providing detailed insights into executi
       },
       {
         "tool": "cbuild2cmake.exe",
-        "args": "C:/Temp/sourabh/vscode-get-started/get_started.cbuild-idx.yml --context-set",
+        "args": "C:/Temp/vscode-get-started/get_started.cbuild-idx.yml --context-set",
         "time_ms": 339
       },
       {
         "tool": "cmake.exe",
-        "args": "-G Ninja -S C:\\Temp\\sourabh\\vscode-get-started\\tmp -B C:\\Temp\\sourabh\\vscode-get-started\\tmp -Wno-dev",
+        "args": "-G Ninja -S C:\\Temp\\vscode-get-started\\tmp -B C:\\Temp\\sourabh\\vscode-get-started\\tmp -Wno-dev",
         "time_ms": 1549
       },
       {
@@ -64,7 +64,7 @@ The output is generated in JSON format, providing detailed insights into executi
       },
       {
         "tool": "cmake.exe",
-        "args": "--build C:\\Temp\\sourabh\\vscode-get-started\\tmp -j 8 --target hello.debug+avh-database -- --quiet",
+        "args": "--build C:\\Temp\\vscode-get-started\\tmp -j 8 --target hello.debug+avh-database -- --quiet",
         "time_ms": 1359
       },
       {
