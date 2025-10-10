@@ -1,6 +1,6 @@
 The Quality Metrics for cbuild table provides a comprehensive overview of key performance indicators related to the quality and security of the cbuild project. This table is intended to facilitate ongoing monitoring and evaluation of the project’s health by tracking essential metrics on a monthly basis.
 
-**Last Reviewed On:** _Nov-2024_
+**Last Updated On:** _Oct-2025_
 
 **Purpose of the Metrics:**
 * **Code Coverage (%):** Measures the percentage of code that is tested by automated tests. A higher coverage percentage indicates better test coverage and potentially fewer bugs.
