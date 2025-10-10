@@ -20,11 +20,11 @@ The Quality Metrics for cbuild table provides a comprehensive overview of key pe
 
 | Metric                         | Month          | Value       | Notes/Comments                           |
 |--------------------------------|----------------|-------------|------------------------------------------|
-| **Code Coverage (%)**          | Nov-2024       | [76%](https://codeclimate.com/github/Open-CMSIS-Pack/cbuild/trends/test_coverage_total) | Code coverage level at this month. |
+| **Code Coverage (%)**          | Nov-2024       | [73%](https://codeclimate.com/github/Open-CMSIS-Pack/cbuild/trends/test_coverage_total) | Code coverage level at this month. |
 | **Blocker Issues Raised**      | Nov-2024       | 0           | Blockers reported this month.            |
 | **Blocker Issues Closed**      | Nov-2024       | 0           | Blockers resolved this month.            |
 | **Regression Issues Raised**   | Nov-2024       | 0           | New regressions reported this month.     |
 | **Regression Issues Closed**   | Nov-2024       | 0           | Regressions resolved this month.         |
-| **Security Score**             | Nov-2024       | [6.9/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/cbuild) | Security assessment rating. |
+| **Security Score**             | Nov-2024       | [7.3/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/cbuild) | Security assessment rating. |
 | **Severe Open Vulnerabilities**| Nov-2024       | [0](https://github.com/Open-CMSIS-Pack/cbuild/security/code-scanning) | Total critical vulnerabilities remaining.|
 
